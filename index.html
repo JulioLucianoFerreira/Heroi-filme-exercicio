@@ -3,322 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Clone_Disney+</title>
+    <title>Matrix</title>
     <link rel="stylesheet" href="./dist/css/main.css">
 </head>
 <body>
-    <header class="header">
-        <div class="header__container">
-            <h1>
-                <img class="header__logo" src="./dist/images/disneyplus.svg" alt="Disney+">
-            </h1>
-            <ul class="header__links">
-                <li class="header__links__item">
-                    <a class="button button--secondary" href="#">Assine agora</a>
-                </li>
-                <li class="header__links__item">
-                    <a class="button button--dark" href="#">Entrar</a>
-                </li>
-            </ul>
-        </div>
 
-    </header>
-    <section class="hero">
-        <div class="hero__content">
-            <div class="hero__content__branding">
-                <img src="./dist/images/disneyplus.svg" alt="Disney+">
-            </div>
-            <h3 class="title--small">
-                AS melhores histórias em um só lugar
-            </h3>
-            <p>
-                <a href="#" class="link-text">Assinar o Disney+</a>
-                <br>
-                <span class="text"> 
-                    R$ 27,90/mês o RS 279,90/ano à vista*
-                </span>
-            </p>
-            <ul class="hero__content__combos">
-                <li class="hero__content__combos__combo">
-                    <img src="./dist/images/logos/disney_star_plus.png" alt="Disney+ - Star+ - Combo+">
-                    <button class="button">Assine Agora</button>
-                    <span class="text"> R$ 45,90/mês*</span>
-                </li>
-                <li class="hero__content__combos__combo">
-                    <img src="./dist/images/logos/disney_star_plus.png" alt="Disney+ - Star+ - Combo+">
-                    <button class="button">Assine Agora</button>
-                    <span class="text"> R$ 45,90/mês*</span>
-                </li>
-            </ul>
-            <p class="text--small">
-                *O preço pode varias caso a assinatura seja feita através de outras plataformas.
-            </p>
-        </div>
-    </section>
-    <section class="shows">
-        <nav class="shows__tabs">
-            <button data-tab-button="em_breve" class="shows__tabs__button shows__tabs__button--is-active">
-                Em breve
-            </button>
-            <button  data-tab-button="populares" class="shows__tabs__button">
-                Mais populares
-            </button>
-            <button  data-tab-button="star-mais" class="shows__tabs__button">
-                Mais no Star+
-            </button>
-        </nav>
-        <ul data-tab-id="em_breve" class="shows__list shows__list--is-active">
-            <li class="shows__list__item">
-                <img src="./dist/images/em_breve/spidey.jpg" alt="Spidey">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/em_breve/desencantada.jpg" alt="desencantada">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/em_breve/lobisomem.jpg" alt="lobisomem">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/em_breve/sem_limites.jpg" alt="sem limites.jpg">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/em_breve/the_santa_clauses.jpg" alt="santa clauses">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/em_breve/willow.jpg" alt="willow">
-            </li>
-        </ul>
-        <ul  data-tab-id="populares" class="shows__list">
-            <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/bluey.jpg" alt="bluey">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/cavaleira_da_lua.jpg" alt="Cavaleira da lua">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/o_incrivel_dr_pol.jpg" alt="O incrivel doutor pol">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/obi_wan.jpg" alt="Obi wan">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/red.jpg" alt="Red">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_populares/tudo_igual_sqn.jpg" alt="Tudo igual só que não">
-            </li>
-        </ul>
-        <ul  data-tab-id="star-mais" class="shows__list">
-            <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/belair.jpg" alt="belair">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/libertadores.jpg" alt="Libertadores">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/nba.jpg" alt="NBA">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/os_simpson.jpg" alt="Os simpsons">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/premier_league.jpg" alt="Premier league">
-            </li>
-                        <li class="shows__list__item">
-                <img src="./dist/images/mais_no_star_plus/the_kardashians.jpg" alt="The kardashians">
-            </li>
-        </ul>
-    </section>
-    <section class="plans">
-        <h2 class="title--big">Escolha seu plano</h2>
-        <ul class="plans__list">
-            <li class="plans__list__item">
-                <img src="./dist/images/logos/disneyplus_underline.png" alt="disney+">
-                <strong class="title--small">R$27,90/mês</strong>
-                <p class="text--big">
-                    No Disney+ você encontra as últimas estreias do cinema, original e clássicos inesquecíveis.
-                </p>
-                <button class="button">Assine agora</button>
-            </li>
-                        <li class="plans__list__item">
-                <img src="./dist/images/logos/disney_star_plus_sm.png" alt="disney+">
-                <strong class="title--small">R$45,90/mês</strong>
-                <p class="text--big">
-                    Assine Disney+ e Star+ juntos. Economize e aproveite agora os dois serviços por um preço único.
-                </p>
-                <button class="button">Assine agora</button>
-            </li>
-                        <li class="plans__list__item">
-                <img src="./dist/images/logos/disney_star_plus_starzplay_underline.png" alt="disney+">
-                <strong class="title--small">R$55,90/mês</strong>
-                <p class="text--big">
-                    Disney+, Star+ e STARZPLAY em um plano especial. Assine agora os três serviços juntos.
-                </p>
-                <button class="button">Assine agora</button>
-            </li>
-        </ul>
-        <p class="text--small">
-            *O preço pode variar caso a assinatura seja feita através de outras plataformas.
-        </p>
-    </section>
+<header class="cabecalho-banner">
+  <div class="sobreposicao">
+    <h1 class="titulo-filme">Herói</h1>
+    <p class="frase-filme">“O ato final de um guerreiro é depor sua espada.”</p>
+  </div>
+</header>
 
-    <section class="image-text-section">
-        <img src="./dist/images/tv_pc_tablet_celular.png" alt="imagem com TV, computador, tablet e celular">
-        <div class="image-text-section__text_container">
-        <h2 class="title">Assita do seu jeito</h2>
-        <p class="text--big">
-            Aproveite a tela grande da TV ou assista no tablet, laptop, celular e outros aparelhos. Nossa seleção de t´tlos em 4K não para de crscer. Além disso, para a felicidade de todos, é possível assistir em até 4 telas ao mesmo tempo. 
-        </p>
-        </div>
-    </section>
-
-        <section class="image-text-section image-text-section--image-full-width" />
-        <picture>
-            <source media ="(max-width: 768px)" srcset="./dist/images/fundo_rei_leao_celular.png">
-            <img src="./dist/images/fundo_rei_leao.png" alt="Rei leão">
-        </picture>
-        <div class="image-text-section__text_container image-text-section--image-full-width__text_container">
-        <h2 class="title">Baixe filmes e séries.</h2>
-        <p class="text--big">
-            Baixe e assista quando e onde quiser. Assim, seus favoritos estão sempre com voce, até mesmo sem internet.
-        </p>
-        </div>
-    </section>
-
-    <section class="available-devices">
-        <h2 class="title">Disponível nos seus dispositivos favoritos</h2>
-        <ul class="available-devices__list">
-            <li class="available-devices__list__item">
-                <img src="./dist/images/dispositivos/computador.png" alt="Computador">
-                <h4 class="title--small">Computador</h4>
-                <ul class="text">
-                    <li>Chome OS</li>
-                    <li>MAcOS</li>
-                    <li>PC Windows</li>
-                </ul>
-            </li>
-            <li class="available-devices__list__item">
-                <img src="./dist/images/dispositivos/tv.png" alt="Computador">
-                <h4 class="title--small">TV</h4>
-                <ul class="text">
-                    <li>Amazon Fire TV</li>
-                    <li>Android TV</li>
-                    <li>Apple TV</li>
-                    <li>Chromecast</li>
-                    <li>TVs LG</li>
-                    <li>Roku</li>
-                    <li>Samsung</li>
-                </ul>
-            </li>
-            <li class="available-devices__list__item">
-                <img src="./dist/images/dispositivos/videogames.png" alt="Computador">
-                <h4 class="title--small">Videogames</h4>
-                <ul class="text">
-                    <li>PS4</li>
-                    <li>PS5</li>
-                    <li>Xbox One</li>
-                    <li>Xbox Series X</li>
-                    <li>Xbox Series s</li>
-                </ul>
-            </li>
-            <li class="available-devices__list__item">
-                <img src="./dist/images/dispositivos/celular.png" alt="Computador">
-                <h4 class="title--small">Celulares e tablets</h4>
-                <ul class="text">
-                    <li>Tablets Amazon Fire</li>
-                    <li>CElulares e Tablets Android</li>
-                    <li>iPhone e iPad</li>
-                </ul>
-            </li>
-        </ul>
-    </section>
-    <section class="faq">
-        <h2 class="title">Perguntas Frequentes</h2>
-        <ul class="faq__questions">
-            <li class="faq__questions__item">
-                <div class="faq__questions__item__question" data-faq-question>
-                    O que está incluído no Disney+?
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • Estreias de filmes, séries originais e clássicos da Disney, Pixar, Marvel, Star Wars, National Geographic e Star.
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • Os torneios mais importantes do mundo e programas da ESPN ao vivo..
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • Até quatro telas ao mesmo tempo com o Disney+ Premium, e até duas com o Disney+ Padrão..
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • Downloads, criação de perfis e controle parental para personalizar a experiência por idade, de acordo com o seu plano..
-                </div>
-            </li>
-            <li class="faq__questions__item">
-                <div class="faq__questions__item__question" data-faq-question>
-                    Onde posso assistir ao Dysney+?
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • O aplicativo do Disney+ está disponível em dispositivos móveis, navegadores, videogames, decodificadores e smart TVs. Confira a lista completa de dispositivos compatíveis na Central de Ajuda.
-                </div>
-            </li>
-            <li class="faq__questions__item">
-                <div class="faq__questions__item__question" data-faq-question>
-                    Quais formas de pagamento posso utilizar?
-                </div>
-                <div class="faq__questions__item__answer text--big">
-                    • Você pode pagar com cartão de crédito, débito ou Mercado Pago, ou por meio de empresas parceiras, como Mercado Livre e provedores locais de TV, telefone e internet.
-                </div>
-            </li>
-        </ul>
-    </section>
-
-    <Footer class="footer">
-        <div class="footer__container">
-            <img class="footer__logo" src="./dist/images/disneyplus.svg" alt="logo Disney+">
-        <ul class="footer__links">
-            <li class="footer__links__item">
-                <div class="language-selector">
-                    <img src="./dist/images/icones/globe.svg" alt="Globo do mundo">
-                <select>
-                    <option>English</option>
-                    <option selected>Português</option>
-                </select>
-                </div>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Termos e condições de uso</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Política de privacidade</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Proteção de dados no Brasil</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Anúncios personalizados</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Dispositivos compatíveis</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Ajuda</a>
-            </li>
-            <li class="footer__links__item">
-                <a class="text--small" href="#">Sobre o Disney+</a>
-            </li>
-        </ul>
-        <p class="text--small">
-            © 2025 Disney e suas empresas afiliadas. Todos os direitos reservados.
-        </p>
-        <p class="text--small">
-            A programação do conteúdo esportivo varia de acordo com o plano. Para usar o Disney+, é necessário ser assinante e ter mais de 18 anos de idade. Conteúdo sujeito a disponibilidade.
-            O serviço Disney+ é comercializado por The Walt Disney Company (Brasil) Ltda., World Trade Center, Av. Das Nações Unidas, 12.551, 12.555, 12.559, Piso 10, São Paulo/SP – CEP 04578-903, Brasil e CNPJ/M 73.042.962/0004-20© 2025 Disney e suas empresas afiliadas. Todos os direitos reservados.
-        </p>
-        </div>
-
-
-    </Footer>
+<section class="sinopse">
+  <h2>Sinopse</h2>
+  <p>
+    Em "Herói", Jet Li interpreta Sem Nome, um guerreiro lendário que enfrenta inimigos para proteger a paz no reino.
+    Cada batalha é uma coreografia impressionante, e o filme explora temas de honra, sacrifício e redenção.
+  </p>
+  <p>
+    Lançado em 2002, "Herói" é um marco do cinema de artes marciais e da cinematografia chinesa. 
+    Dirigido por Zhang Yimou, o filme se destaca pelas cores vibrantes, cenários grandiosos e narrativas visuais que tornam cada cena uma obra de arte.
+  </p>
+</section>
 
 
 
-    <script src="./src/scrypts/main.js"></script>
+<section class="elenco">
+  <h2>Elenco Principal</h2>
+  <div class="lista-elenco">
+    <div class="ator">
+      <img src="./src/images/jet-li.webp" alt="Jet Li">
+      <p><strong>Jet Li</strong><br>Sem Nome</p>
+    </div>
+    <div class="ator">
+      <img src="./src/images/Tony Leung Chiu-Wai.jpg" alt="Tony Leung">
+      <p><strong>Tony Leung Chiu-Wai</strong><br>Assassino dos Nove</p>
+    </div>
+    <div class="ator">
+      <img src="./src/images/Maggie Cheung.webp" alt="Maggie Cheung">
+      <p><strong>Maggie Cheung</strong><br>Espada Vermelha</p>
+    </div>
+    <div class="ator">
+      <img src="./src/images/donnie.jpg" alt="Donnie Yen">
+      <p><strong>Donnie Yen</strong><br>Espada Azul</p>
+    </div>
+    <div class="ator">
+      <img src="./src/images/Zhang Ziyi.jpg" alt="Zhang Ziyi">
+      <p><strong>Zhang Ziyi</strong><br>Espada Verde</p>
+    </div>
+    <div class="ator">
+      <img src="./src/images/Chen Daoming.webp" alt="Chen Daoming">
+      <p><strong>Imperador</strong><br>Imperador do Reino</p>
+    </div>
+  </div>
+</section>
+
+
+<section class="galeria">
+  <h2>Galeria</h2>
+  <div class="grid-imagens">
+    <img src="./src/images/01.jpg" alt="Cena 1">
+    <img src="./src/images/02.jpg" alt="Cena 2">
+    <img src="./src/images/03.jpg" alt="Cena 3">
+    <img src="./src/images/04.jpg" alt="Cena 4">
+    <img src="./src/images/05.jpg" alt="Cena 5">
+    <img src="./src/images/06.jpg" alt="Cena 6">
+  </div>
+</section>
+
+<section class="trailer">
+  <h2>Trailer Oficial</h2>
+  <div class="video-wrap">
+    <iframe src="https://www.youtube.com/watch?v=_USDk5jaGek" title="Trailer Herói" allowfullscreen></iframe>
+  </div>
+</section>
+
+
+  <footer class="rodape">
+    <div class="conteudo-rodape">
+      <p>Site sobre o filme <strong>Herói</strong> | Criado por Julio Luciano Ferreira</p>
+      <p>
+        <a href="https://www.imdb.com/title/tt0299977/" target="_blank">IMDB</a> |
+        <a href="https://pt.wikipedia.org/wiki/Her%C3%B3i_(filme)" target="_blank">Wikipedia</a>
+      </p>
+      <p>© 2025 Todos os direitos reservados</p>
+    </div>
+  </footer>
+
+
+
+
+
+
+
 </body>
 </html>
